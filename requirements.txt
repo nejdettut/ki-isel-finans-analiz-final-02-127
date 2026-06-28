@@ -1,0 +1,8 @@
+fastapi>=0.110.0          # FastAPI web framework for REST API endpoints
+uvicorn[standard]>=0.28.0 # High performance ASGI server to run FastAPI
+streamlit>=1.32.0         # Frontend web application library
+google-generativeai>=0.4.1 # Google Gemini API integration client
+groq>=0.5.0               # Groq SDK for llama3 backup model
+python-dotenv>=1.0.1      # Read environment variables from .env
+requests>=2.31.0          # Python HTTP requests client for frontend-backend communication
+pydantic>=2.6.0           # Data validation models
